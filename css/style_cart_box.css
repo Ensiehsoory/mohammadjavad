@@ -1,0 +1,260 @@
+@font-face {
+   font-family: 'shabnam';
+   src: url('../font/Shabnam-Bold.woff2');
+   font-weight: normal;
+   font-style: normal;
+}
+
+* {
+   font-family: shabnam;
+   font-feature-settings: "liga" 1, "numr", 1, "lunm" 1;
+}
+
+.container{
+   display: flex;
+   flex-direction: row-reverse;
+   justify-content: space-between;
+   gap: 20px;
+   padding: 20px;
+   max-width: 1300px;
+   box-sizing: border-box;
+   height: 80vh;
+   margin-right: 10px;
+   margin-left: 10px;
+   margin-top: 120px;
+   margin-bottom: 150px;
+   border-radius: 10px;
+   background-color: #f0f4fc;
+   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+}
+.cart_rigth{
+   flex: 2;
+   display: flex;
+   flex-direction: row-reverse;
+   gap: 15px;
+   height: 600px;
+   padding: 20px;
+
+   
+}
+.cart_left{
+   flex: 1;
+   height: fit-content;
+   display: flex;
+   flex-direction: column;
+   padding: 20px;
+   text-align: right;
+
+   
+}
+.cart_left, .cart_rigth{
+   height: 70%;
+   flex: 1;
+   min-height: 300px;
+   border-radius: 8px;
+
+
+}
+.cart_item h3{
+   font-weight: bold;
+   font-size: 22px;
+}
+.item_img{
+   display: flex;
+   flex-direction: row-reverse;
+   gap: 20px;
+   align-items: center;
+   border-top: 1px solid #ccc;
+   padding-top: 18px;
+   width: 600px;
+   margin-top: 26px;
+}
+.item_img img{
+   width: 110px;
+   height: 110px;
+   object-fit: cover;
+   border-radius: 10px;
+   border: 1px solid #ddd;
+   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+
+}
+.cart_item{
+   display: flex;
+   flex-direction: column;
+   align-items:flex-end;
+   gap: 16px;
+   padding: 16px;
+   border-radius: 12px;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+   background-color: #fafafa;
+   transition: box-shadow 0.3s ease;
+   width: 600px;
+   height: 600px;
+}
+.cart_item:hover{
+   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+.item_details{
+   flex: 1;
+   display: flex;
+   flex-direction: column;
+   gap: 6px;
+
+}
+.item_title{
+   font-weight: bold;
+   font-size: 18px;
+   color: #222;
+   margin-top: 20px;
+   
+}
+.item_price{
+   font-weight: bold;
+   font-size: 15px;
+   border-top: 1px solid #ccc;
+   padding-top: 12px;
+   color:  #666;
+   margin-top: 50px;
+   text-align: center;
+}
+.quantity{
+   display: flex;
+   flex-direction: row;
+   gap: 12px;
+   align-items: flex-end;
+   align-items: center;
+   justify-content: center;
+   margin-top: 40px;
+   width: 600px;
+   text-align: center;
+}
+.quantity button{
+   background-color: #ff4d4f;
+   color: white;
+   border: none;
+   padding: 6px 12px;
+   border-radius: 6px;
+   font-size: 13px;
+   cursor: pointer;
+   transition: background 0.3s ease;
+   width: 34px;
+   text-align: center;
+
+}
+.quantity button:hover{
+   background-color: #d9363e;
+}
+.item_total{
+   font-weight: bold;
+   font-size: 16px;
+   border-top: 1px solid #ccc;
+   padding-top: 12px;
+   margin-top: 60px;
+   color: #111;
+   text-align: center;
+}
+
+.summary{
+   background-color: #fafafa;
+   border-radius: 12px;
+   padding: 20px;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+   display: flex;
+   flex-direction: column;
+   gap: 16px;
+   border: 1px solid #e6e6e6;
+
+}
+.summary:hover{
+   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+.summary h3{
+   font-weight: bold;
+   font-size: 22px;
+}
+.summary h5{
+   font-weight: bold;
+   font-size: 16px;
+   border-top: 1px solid #ccc;
+   padding-top: 12px;
+   margin-top: 28px;
+   color: #111;
+   text-align: right;
+}
+.summary p{
+   font-weight: bold;
+   font-size: 15px;
+   border-top: 1px solid #ccc;
+   padding-top: 12px;
+   margin-top: 20px;
+   color:  #666;
+}
+.discount_code{
+   display: flex;
+   flex-direction:column;
+   justify-content: center;
+   align-items: center;
+   gap: 14px;
+   background-color: #fafafa;
+   border-radius: 12px;
+   padding: 20px;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+   border: 1px solid #e6e6e6;
+   margin-top: 20px;
+   height: 220px;
+
+
+}
+.discount_code:hover{
+   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+.discount_code button{
+   background-color: #00b894;
+   color: white;
+   border: none;
+   border-radius: 8px;
+   font-size: 16px;
+   cursor: pointer;
+   transition:  background 0.3s ease;
+   font-weight: 500;
+   height: 40px;
+   width: 125px;
+   text-align: center;
+}
+.discount_code button:hover{
+   background-color: #09866d;
+}
+.discount_code input{
+width: 160px;
+height: 40px;
+background-color: #e1e1e1;
+border: none;
+border-radius: 8px;
+text-align: right;
+padding-right: 10px;
+
+
+}
+.discount_code input:hover{
+   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+.checkout_button button{
+   background-color: #007BFF;
+   color: white;
+   border: none;
+   border-radius: 8px;
+   font-size: 16px;
+   cursor: pointer;
+   transition:  background 0.3s ease;
+   margin-top: 32px;
+   font-weight: 500;
+   height: 50px;
+   width: 150px;
+   text-align: center;
+
+}
+.checkout_button button:hover{
+   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+   background-color: #0752a1;
+  
+}

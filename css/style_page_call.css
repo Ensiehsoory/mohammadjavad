@@ -1,0 +1,96 @@
+@font-face {
+   font-family: 'shabnam';
+   src: url('../font/Shabnam-Bold.woff2');
+   font-weight: normal;
+   font-style: normal;
+}
+
+
+* {
+   font-family: shabnam;
+}
+body{
+   background-color: #fdfdfd;
+   margin: 0;
+   padding: 0;
+
+}
+.head{
+   background-color: #222;
+   color: white;
+   padding: 20px;
+   text-align: center;
+}
+.container-2{
+   background-color: #ffffff;
+   padding: 25px;
+   margin-top: -750px;
+   width: 70%;
+   margin-right: auto;
+   margin-left: auto;
+   border-radius: 10px;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+   transition: 0.3s ease;
+   margin-bottom: 100px;
+   direction: rtl;  
+}
+.container-2:hover{
+            
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+   
+}
+.container{
+   max-width: 900px;
+   margin: 30px auto;
+   background-color: white;
+   padding: 40px;
+   border-radius: 8px;
+   
+
+}
+h2{
+   color: #444;
+}
+.p{
+   line-height: 1.8;
+   color: #666;
+}
+label{
+   display: block;
+   margin-top: 15px;
+   margin-bottom: 5px;
+   color: #333;
+}
+input, textarea{
+padding: 10px;
+border: 1px solid #ccc;
+}
+#name{
+   width: 30%;
+}
+#email{
+   width: 40%;
+}
+#message{
+   width: 90%;
+   height: 150px;
+}
+.button{
+   margin-top: 20px;
+   padding: 10px 20px;
+   background-color: #007BFF;
+   color: white;
+   border: none;
+   border-radius: 6px;
+   cursor: pointer;
+}
+.button:hover{
+   background-color: #0056b3;
+}
+.footer{
+   background-color: #222;
+   color: white;
+   text-align: center;
+   padding: 10px;
+   margin-top: 40px;
+}
